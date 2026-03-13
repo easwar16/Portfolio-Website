@@ -5,9 +5,9 @@
   --foreground: #ededed;
   --muted: #a3a3a3;
   --accent: #e5e5e5;
-  --card: #171717;
-  --card-hover: #1e1e1e;
-  --border: #262626;
+  --card: #141414;
+  --card-hover: #1a1a1a;
+  --border: #222222;
 }
 
 @theme inline {
@@ -44,20 +44,13 @@ body {
   color: #0a0a0a;
 }
 
-/* Smooth scrollbar styling */
+/* Hide scrollbar for a cleaner look */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 0px;
 }
 
-::-webkit-scrollbar-track {
-  background: var(--background);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--border);
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--muted);
+/* Smooth cursor for interactive elements */
+a,
+button {
+  cursor: pointer;
 }
